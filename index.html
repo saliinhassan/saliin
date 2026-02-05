@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clothing Store</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+    }
+
+  
+    .navbar{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:rgba(0,0,0,0.8);
+      color:#fff;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 40px;
+      z-index:1000;
+    }
+
+    .logo{
+      font-size:22px;
+      font-weight:bold;
+    }
+
+    .nav-links{
+      list-style:none;
+      display:flex;
+      gap:25px;
+    }
+
+    .nav-links a{
+      color:#fff;
+      text-decoration:none;
+      font-size:16px;
+    }
+
+    .nav-links a:hover{
+      color:#f4b400;
+    }
+
+   
+    .hero{
+      min-height:100vh;
+      background-image:url(assets/67629eb3eabb39a344cd1dcb_6752f1c4691796371f7d048c_Designer-Outlet-Stores.jpeg);
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding-top:80px;
+      position:relative;
+    }
+
+    .overlay{
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.4);
+    }
+
+    .hero-content{
+      position:relative;
+      text-align:center;
+      color:#fff;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:48px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      margin-bottom:25px;
+    }
+
+    .shop-btn{
+      display:inline-block;
+      padding:12px 30px;
+      font-size:16px;
+      background:#f4b400;
+      color:#000;
+      text-decoration:none;
+      border-radius:5px;
+    }
+
+    .shop-btn:hover{
+      background:#fff;
+    }
+    .footer{
+  background:#222;
+  color:#fff;
+  padding:50px 20px 20px 20px;
+}
+
+.footer-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:30px;
+  justify-content:space-between;
+}
+
+.footer-box{
+  flex:1;
+  min-width:180px;
+}
+
+.footer-box h3{
+  margin-bottom:15px;
+  font-size:18px;
+  color:#f4b400;
+}
+
+.footer-box ul{
+  list-style:none;
+  padding:0;
+}
+.footer-box ul li{
+  margin-bottom:10px;
+}
+.footer-box ul li:hover{
+  text-decoration:underline;
+  cursor:pointer;
+}
+
+/* Newsletter */
+.newsletter-form{
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+}
+.newsletter-form input{
+  flex:1;
+  padding:8px;
+  border-radius:4px;
+  border:none;
+}
+.newsletter-form button{
+  padding:8px 12px;
+  border:none;
+  border-radius:4px;
+  background:#f4b400;
+  color:#222;
+  cursor:pointer;
+}
+
+.footer-bottom{
+  margin-top:30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-top:1px solid #444;
+  padding-top:20px;
+}
+.social-icons span{
+  margin-left:10px;
+  cursor:pointer;
+}
+.facbook:hover{
+  background-color: red;
+}
+.twiter:hover:hover{
+  background-color: red;
+}
+.world:hover{
+  background-color: red;
+}
+.instagram:hover{
+  background-color: red;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Clothing Store</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">about</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="register.html">register</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Online Clothing Store</h1>
+      <p>Discover the latest fashion trends</p>
+
+    
+      <a href="shop.html" class="shop-btn">Shop Now</a>
+   
+    </div>
+  </section>
+<section>
+  <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>Top Products</h3>
+      <ul>
+        <li>Dresses</li>
+        <li>T-Shirts</li>
+        <li>Pants</li>
+        <li>Shoes</li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>About Us</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Features</h3>
+      <ul>
+        <li>Free Shipping</li>
+        <li>Online Support</li>
+        <li>Secure Payment</li>
+        <li>Gift Cards</li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Resources</h3>
+      <ul>
+        <li>Size Guide</li>
+        <li>Return Policy</li>
+        <li>FAQ</li>
+        <li>Blog</li>
+      </ul>
+    </div>
+
+    <div class="footer-box newsletter">
+      <h3>Newsletter</h3>
+      <p>Sign up for latest updates and discounts on our clothing</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your Email Address">
+        <button>→</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>Copyright ©2026 All rights reserved | Clothing Store</p>
+   <div class="social-icons">
+      <span class="facbook">f</span>
+      <span class="twiter">t</span>
+      <span class="world">🌐</span>
+      <span class="instagram">in</span>
+    </div>
+  </div>
+</footer>
+
+</section>
+</body>
+</html>
